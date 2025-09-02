@@ -1,0 +1,3 @@
+This project is called odin recipes. On this project i will upgrade my skills of using a html for creating
+text for a website, linking to another website page in the same website, using unordered and odered lists,
+using commands like images for making a site just a little bit prettier. Bolding and emphesising the words that should be important. Using my skills to create headers to specify what is important, making paragraphs.
