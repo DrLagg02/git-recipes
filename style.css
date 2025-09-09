@@ -7,3 +7,23 @@ html {
 *::after {
     box-sizing: inherit;
 }
+
+.intro {
+    text-align: center;
+    font-size: 40px
+}
+
+.pancakes {
+    text-align: left
+}
+
+
+.toast {
+    margin-top: -17px;
+    text-align: center
+}
+
+.tortilla {
+    margin-top: -17px;
+    text-align: right
+}
