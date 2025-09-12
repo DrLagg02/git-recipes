@@ -7,7 +7,9 @@ html {
 *::after {
     box-sizing: inherit;
 }
-
+*{
+    background-color: #eceded
+}
 .intro {
     text-align: center;
     font-size: 40px;

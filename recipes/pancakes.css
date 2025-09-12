@@ -1,0 +1,17 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+*{
+    background-color: #eceded;
+    font-family: "Times New Roman", Times, sans-serif;
+}
+
+p {
+}
